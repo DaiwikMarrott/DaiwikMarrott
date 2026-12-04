@@ -117,8 +117,8 @@ When I'm not at a keyboard, I'm under a barbell. I'm a recipient of the **SFU Re
 
 ### 🔁 Latest pit stops
 <!-- PITSTOPS:START -->
+- 🔧 [**Room_tracker**](https://github.com/DaiwikMarrott/Room_tracker) <sub>· Dec 3, 2026</sub>
 - 🔧 [**TracePilot**](https://github.com/DaiwikMarrott/TracePilot) <sub>· Nov 20, 2026</sub>
-- 🔧 [**Room_tracker**](https://github.com/DaiwikMarrott/Room_tracker) <sub>· Nov 1, 2026</sub>
 - 🔧 [**CMPT372---ass3-**](https://github.com/DaiwikMarrott/CMPT372---ass3-) <sub>· Aug 10, 2026</sub>
 - 🔧 [**F1-Display**](https://github.com/DaiwikMarrott/F1-Display) <sub>· Jul 7, 2026</sub>
 - 🔧 [**SecureThings_272_GP**](https://github.com/DaiwikMarrott/SecureThings_272_GP) — Group Project for CMPT272 <sub>· Dec 4, 2024</sub>
