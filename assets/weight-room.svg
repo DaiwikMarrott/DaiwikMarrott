@@ -54,7 +54,7 @@
     </g>
 <g class="row" style="animation-delay:1.3s">
       <text class="mono" x="650" y="240" font-size="12" fill="#9a9aab" letter-spacing="1.5">AVG REPS PER SESSION</text>
-      <text class="mono" x="1168" y="240" font-size="18" font-weight="700" fill="#ffffff" text-anchor="end">6.6</text>
+      <text class="mono" x="1168" y="240" font-size="18" font-weight="700" fill="#ffffff" text-anchor="end">6.7</text>
       <line x1="650" x2="1168" y1="254" y2="254" stroke="#262633"/>
     </g>
     <text class="mono" x="650" y="282" font-size="12" fill="#6b6b7b">// progressive overload, applied to code</text>
